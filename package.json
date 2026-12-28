@@ -27,7 +27,7 @@
     "alexa-remote2"
   ],
   "engines": {
-    "node": ">=20"
+    "node": ">=22.19.0"
   },
   "bin": {
     "alexa-mcp": "dist/index.js"
@@ -49,12 +49,12 @@
     "test": "npm run build && node --test"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.29.0",
-    "alexa-remote2": "^8.1.0",
-    "zod": "^3.23.0"
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "alexa-remote2": "^9.0.0",
+    "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@types/node": "^22.0.0",
-    "typescript": "^5.6.0"
+    "@types/node": "^22.20.8",
+    "typescript": "^7.1.2"
   }
 }

@@ -119,7 +119,7 @@ export function initAlexa(
         usePushConnection: cfg.usePushConnection,
         cookieRefreshInterval: cfg.cookieRefreshIntervalMs,
       } as any,
-      (err?: Error) => {
+      (err?: Error | null) => {
         if (settled) {
           // Re-fired by the refresh timer: just log; the promise is long resolved.
           if (err) (cfg.logger ?? console.error)(`[alexa] refresh error: ${err.message}`);

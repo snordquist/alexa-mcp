@@ -11,7 +11,7 @@ async function main() {
   const { alexa } = await initAlexa(); // interactive=false -> errors if no token
 
   const getDevices = promisify(alexa.getDevices).bind(alexa);
-  const getRoutines = promisify(alexa.getAutomationRoutines).bind(alexa);
+  const getRoutines = promisify<number, any>(alexa.getAutomationRoutines).bind(alexa);
   const getScenes = promisify(alexa.getSmarthomeEntities).bind(alexa);
 
   const devices: any = await getDevices();
