@@ -42,7 +42,7 @@ It is **read-only by default**. Destructive tools are only registered when you e
 
 ## Requirements
 
-- **Node ≥ 20** (compiles with `tsc` to `dist/`, then runs on plain Node — no bundler).
+- **Node ≥ 22.19** (compiles with `tsc` to `dist/`, then runs on plain Node — no bundler).
 - An Amazon account with **app-based 2FA** (SMS/email OTP no longer works with Amazon's login).
 - Log in from a device/browser **without** the Alexa app installed (otherwise Amazon deep-links
   into the app instead of finishing the web login).

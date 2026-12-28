@@ -5,7 +5,7 @@ extend it or understand the non-obvious bits of Amazon's internal Alexa API.
 
 ## Stack
 
-- **TypeScript / Node ≥ 20.** Compiled with `tsc` to `dist/`, run on plain Node — no bundler,
+- **TypeScript / Node ≥ 22.19.** Compiled with `tsc` to `dist/`, run on plain Node — no bundler,
   no `tsx`. (Node can strip types natively, but it does not rewrite `.js` import specifiers to
   `.ts`, so the compiled-output path is used.)
 - **MCP:** `@modelcontextprotocol/sdk` (`McpServer` + `registerTool`, stdio transport).
